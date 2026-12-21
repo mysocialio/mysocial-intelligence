@@ -1,5 +1,7 @@
 # Mysocial Intelligence
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mysocialio-mysocial-intelligence-b7cab63c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mysocialio-mysocial-intelligence-b7cab63c)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/mysocial-io-mcp)
 
 **A social media MCP server for creators.** Your Instagram, TikTok, YouTube,
